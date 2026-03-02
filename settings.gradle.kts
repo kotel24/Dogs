@@ -34,22 +34,22 @@ dependencyResolutionManagement {
 // APP
 include(":composeApp")
 
-//// COMMON
+// COMMON
 //include(":common:mvi:mvi-general")
 //include(":common:mvi:mvi-koin-voyager")
 //include(":common:logger")
 //include(":common:utils")
 //
-//// CORE
+// CORE
 include(":core:network")
 include(":core:database")
 //include(":core:recources")
 //
-//// FEATURES
+// FEATURES
 //include(":features:main-screen:main-screen-api")
 //include(":features:main-screen:main-screen-impl")
 //include(":features:dog-screens:dog-screens-api")
 //include(":features:dog-screens:dog-screens-impl")
 //
-//// COMPONENTS
+// COMPONENTS
 //include(":components:dogs:dogs")
