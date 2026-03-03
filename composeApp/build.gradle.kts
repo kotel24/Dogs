@@ -34,7 +34,7 @@ kotlin {
             //implementation(projects.core.recources)
             implementation(projects.core.database)
             //implementation(projects.components.dogs)
-            //implementation(projects.features.mainScreen.mainScreenApi)
+            implementation(projects.features.mainScreen.mainScreenApi)
             //implementation(projects.features.mainScreen.mainScreenImpl)
             //implementation(projects.features.dogScreens.dogScreensImpl)
             implementation(compose.runtime)

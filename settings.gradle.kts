@@ -46,8 +46,8 @@ include(":core:database")
 //include(":core:recources")
 //
 // FEATURES
-//include(":features:main-screen:main-screen-api")
-//include(":features:main-screen:main-screen-impl")
+include(":features:main-screen:main-screen-api")
+include(":features:main-screen:main-screen-impl")
 //include(":features:dog-screens:dog-screens-api")
 //include(":features:dog-screens:dog-screens-impl")
 //
